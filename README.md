@@ -12,20 +12,21 @@ Credits and references used in this README:
 -->
 
 # 🦇 Wahid
-**`Aspiring ML Engineer`** 
+**`Software Engineer`** 
 
 ## About Me
 I'm a CSE student who enjoys building apps that integrate with AI.
 
+- relaible backend that scales with load
 - From classical-ml to backend that scales with ml.
 - Also solving leetcode.
-- Currently exploring : Nextjs, Typescript, System Design
+- Currently exploring : Typescript, System Design
 
 
 ## Skill stack
 <!-- Skill icons provided by skill-icons. Full icon list and names:
      https://github.com/tandpfun/skill-icons?tab=readme-ov-file#icons-list -->
-[![My Skills](https://skillicons.dev/icons?i=cpp,python,react,nodejs,mysql,postgres,django,sklearn,tensorflow,&theme=light)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=cpp,python,react,nodejs,nextjs,mysql,postgres,kafka,redis,django,sklearn,tensorflow,&theme=light)](https://skillicons.dev)
 
 
 ## Links
@@ -36,4 +37,3 @@ I'm a CSE student who enjoys building apps that integrate with AI.
 </a>
 
 <!-- Optional: fun GIF. Consider replacing with contribution streak or removing for a tighter, more professional finish. -->
-![image](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdXh2ZzdlYWZndHl2dWcyb2RveHlpYzhsand5YmRmaHRwdXhlcGZhZyZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/l3q2wJsC23ikJg9xe/giphy.gif)
