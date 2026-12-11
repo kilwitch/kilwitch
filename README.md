@@ -11,7 +11,7 @@ Credits and references used in this README:
    https://github.com/anuraghazra/github-readme-stats
 -->
 <p align="center">
-  <img src="./assets/banner.gif" width="100%" alt="Profile Banner" />
+  <img src="./assets/download.gif" width="100%" alt="Profile Banner" />
 </p>
 
 # 🦇 Wahid
