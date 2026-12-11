@@ -10,9 +10,12 @@ Credits and references used in this README:
 3) GitHub stats card:
    https://github.com/anuraghazra/github-readme-stats
 -->
+<p align="center">
+  <img src="./assets/profile.gif" width="100%" alt="Profile Banner" />
+</p>
 
 # 🦇 Wahid
-<img src="./assets/banner.gif" width="180" align="right" alt="Animated profile GIF" />
+
 **`Software Engineer`** 
 
 ## About Me
