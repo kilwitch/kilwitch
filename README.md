@@ -12,6 +12,7 @@ Credits and references used in this README:
 -->
 
 # 🦇 Wahid
+<img src="./assets/banner.gif" width="180" align="right" alt="Animated profile GIF" />
 **`Software Engineer`** 
 
 ## About Me
